@@ -237,11 +237,12 @@ https://github.com/user-attachments/assets/ce5ae2bb-569a-4837-b8e7-9a247c43f49b
 
 
 
-What it shows (1 min 57 s, staff screens masked, made-up data only): a customer message in the Telegram simulator →
-the ticket with its draft, evidence and procedure citations (a citation opens the PDF at the page) → the reminder
-e-mail (a link only, no customer data) → a small edit and approval → the reply in the simulator → a prompt-injection
-message handed to a person with no draft → the staff chatbot answering with citations → the audit log → the same flow
-on a real Telegram bot made with BotFather.
+What it shows (1 min 53 s, staff screens masked, made-up data only): a customer message in the Telegram simulator →
+the LangGraph pipeline drafts a reply and the Drafts badge pops up → the draft with its evidence, procedure citations
+(a citation opens the PDF at the page) and D&D → a supervisor approves → the reply arrives in the simulator → a
+prompt-injection message handed to a person with no draft → an unlinked chat that gets no shipment details → the
+shipment lookup finding a real document mismatch → the staff chatbot answering with citations → the audit log and
+stats → an admin who cannot open tickets.
 
 ## Licence
 

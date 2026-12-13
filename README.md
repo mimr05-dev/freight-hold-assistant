@@ -13,7 +13,7 @@ cause with evidence, does the D&D arithmetic in code, searches the procedures an
 drafts replies to Telegram messages that **a person approves before anything is sent**. No personal data reaches the
 model, the search index or the logs.
 
-> Demo video (2 min): see [Demo video](#demo-video) below.
+> Demo video (2 min):[ see [Demo video](#demo-video) below](https://github.com/user-attachments/assets/1aafc8a8-20bf-493f-a0f4-9d180f935e95).
 
 ---
 

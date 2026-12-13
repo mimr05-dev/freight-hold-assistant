@@ -13,8 +13,7 @@ cause with evidence, does the D&D arithmetic in code, searches the procedures an
 drafts replies to Telegram messages that **a person approves before anything is sent**. No personal data reaches the
 model, the search index or the logs.
 
-> Demo video (2 min):[ see [Demo video](#demo-video) below](https://github.com/user-attachments/assets/1aafc8a8-20bf-493f-a0f4-9d180f935e95).
-
+> Demo video (2 min): see [Demo video](#demo-video) below.
 ---
 
 ## What it does
@@ -232,7 +231,11 @@ Never committed: `.env`, `data/` (database, vault, OCR cache, index, logs), the 
 
 ## Demo video
 
-VIDEO_GOES_HERE
+
+
+https://github.com/user-attachments/assets/ce5ae2bb-569a-4837-b8e7-9a247c43f49b
+
+
 
 What it shows (1 min 57 s, staff screens masked, made-up data only): a customer message in the Telegram simulator →
 the ticket with its draft, evidence and procedure citations (a citation opens the PDF at the page) → the reminder

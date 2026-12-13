@@ -1,0 +1,30 @@
+# Secrets
+.env
+*.key
+# Data this tool writes: database, encrypted vault, OCR cache, index, logs, redacted images, eval copies
+data/
+index/
+vault/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+# Course material and personal data: never publish
+exports/
+company_files/
+Capstone2_student/
+*.eml
+*.xlsx
+freight-forwarder-image.tar
+# Evaluation output may contain drafts; the masked summary in docs/ is enough
+eval/results.json
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
